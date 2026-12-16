@@ -291,6 +291,34 @@ body[data-mode="dark"] .float-btn{color:var(--accent);}
 .hero-portrait img{display:block; width:100%; height:auto; aspect-ratio:560/414; object-fit:cover;}
 .hero-emoji{display:none;}
 @media(max-width:640px){ .hero-portrait{width:104px;} }
+
+/* ===== The Snag Tag fixes 2026-12-16: calmer, lighter, easier to read ===== */
+body{font-size:16px}
+.check-title{font-size:15.5px}
+.detail-value,.tip-text{font-size:15px;line-height:1.6}
+.measurement-box{font-size:13.5px}
+.zone-header-text p{font-size:14.5px}
+.legend-item{font-size:12.5px}
+.detail-label,.check-num,.check-risk{font-size:11px}
+.modal-body{font-size:15px}
+.zone-tab{font-size:14px}
+.btn{font-size:14px}
+.module-card .m-age{font-size:12.5px}
+.zone-disclaimer{font-size:12.5px}
+body[data-mode="light"] .topbar{background:var(--surface);color:var(--ink);border-bottom:1px solid var(--line)}
+body[data-mode="light"] .topbar :where(.topbar-tagline){color:var(--ink-soft)}
+body[data-mode="light"] .tool-btn{background:var(--tile);border-color:var(--line);color:var(--ink)}
+body[data-mode="light"] .progress-pill span{color:var(--ink)}
+body[data-mode="light"] .hero{background:linear-gradient(180deg,var(--surface) 0%,var(--bg) 100%)}
+body[data-mode="light"] .hero :where([class^="hero-"],[class*=" hero-"]){color:var(--ink-mid)}
+body[data-mode="light"] .hero-title{color:var(--ink)}
+body[data-mode="light"] .hero-badge{color:var(--accent-dark)}
+body[data-mode="light"] .footer{background:var(--surface-2);color:var(--ink-soft)}
+body[data-mode="light"] .footer strong{color:var(--ink)}
+#btn-seller{display:none}
+body.seller-on #btn-seller{display:inline-block}
+@media(max-width:600px){.float-nav{right:10px;bottom:14px}.float-nav .float-btn:not(:first-child){display:none}.float-btn{width:38px;height:38px;font-size:16px}}
+#tst-safe .box .big{font-size:17px;font-weight:700;text-transform:none;letter-spacing:0;line-height:1.4}
 </style>
 </head>
 <body data-mode="light">
@@ -327,7 +355,7 @@ body[data-mode="dark"] .float-btn{color:var(--accent);}
   <span class="hero-kicker mono">SafeLife - Age Group Collection · Toddler, 1–3 yrs</span>
   <span class="hero-emoji" id="hero-icon">🧒</span>
   <div class="hero-title" data-i18n="heroTitle">Toddler Safety - 1 to 3 Years</div>
-  <div class="hero-subtitle" data-i18n="heroSub">84 evidence-based safety checks across 6 zones · Toddlers are fast, fearless, and have zero sense of danger</div>
+  <div class="hero-subtitle" data-i18n="heroSub">84 evidence-based safety checks across 6 zones · Toddlers are curious and quick - a few calm changes keep them safe to explore</div>
   <p class="hero-disclaimer" style="font-size:0.72rem; opacity:0.65; margin-top:6px; max-width:640px;">This guide provides general safety information and is not a substitute for professional advice. Always consult a qualified childproofing professional, pediatrician, or the manufacturer instructions for your specific products and situation.</p>
   <div class="hero-badges">
     <div class="hero-badge" data-zone="1"><span class="zic" data-zi="z1"></span> <span data-i18n="bz1">Sleep &amp; Bedroom</span></div>
@@ -463,7 +491,7 @@ const QR_IMAGE   = '';   // paste your QR code as a data URL: 'data:image/png;ba
 // I18N - full interface language packs (check content in English, verified guidance)
 // ═══════════════════════════════════════════
 const I18N = {
-en:{name:'English',manual:'Manual',cheat:'Cheat Sheet',printPdf:'Print / PDF',save:'Save',load:'Load',theme:'Theme',checksDone:'checks done',heroTitle:'Toddler Safety - 1 to 3 Years',heroSub:'84 evidence-based safety checks across 6 zones · Toddlers are fast, fearless, and have zero sense of danger',bz1:'Sleep & Bedroom',bz2:'Mealtime',bz3:'Water & Bathroom',bz4:'Feelings & Safeguarding',bz5:'Garden & Outdoors',bz6:'Car & Road',overallProgress:'Overall Progress',ofWord:'of',z1:'Bedroom & Sleep',z2:'Kitchen & Mealtime',z3:'Bathroom & Water',z4:'Emotional & Safeguarding',z5:'Outdoor & Community',z6:'Car, Travel & Road',zd1:'14 checks: cot-to-bed transition, stair gates, window restrictors, blind cords, button batteries and furniture tip-over.',zd2:'14 checks: choking foods, hot-drink scalds, highchairs, allergies, dishwasher dangers and toddler nutrition.',zd3:'14 checks: bath drowning risk, scalds, toilet locks, medicines, toothbrushing and slip hazards.',zd4:'14 checks: PANTS body safety, tantrums, positive discipline, screen time, language red flags and safeguarding.',zd5:'14 checks: driveways, ponds, paddling pools, toxic plants, playgrounds, dog bites and road awareness.',zd6:'14 checks: UN R129 from 15 months, rear-facing, harness fit, hot cars, road crossing and travel.',critical:'Critical',high:'High',medium:'Medium',low:'Low',legendCritical:'Critical = immediate action',legendHigh:'High = urgent attention',noResults:'No checks match your search. Try different keywords.',searchPh:'Search checks… e.g. stair gate, grapes, blind cord, car seat, pond…',who:'Who',what:'What',where:'Where',why:'Why',how:'How',standards:'Standards & Measurements',example:'Real-World Example',quickTip:'Quick Win',markAll:'Mark All Complete',unmarkAll:'Unmark All',expandAll:'Expand All',collapseAll:'Collapse All',celebrate:'All 84 checks complete - your home is SafeLife certified! Print your checklist as a keepsake.',collTitle:'The SafeLife Collection',collSub:'One safety system for every stage of life. Every module below is a complete, standalone 84-check system - available separately, or as the full 12-module bundle.',owned:'✓ Current Module',addon:'Available Separately',disclaimer:'This checklist is educational and does not replace professional medical advice. Always consult your doctor or health professional.',manualTitle:'User Manual',cheatTitle:'Emergency Cheat Sheet',printTitle:'Print or Save as PDF',printHint:'Choose what to print. To save as a PDF instead of printing on paper, choose "Save as PDF" as the printer in the print dialog.',printZone:'Current zone only',printCheat2:'Cheat sheet',printAll:'Full checklist (all 84)',printCheat:'🖨️ Print cheat sheet',langNote:'Safety check content is written in English (verified international guidance). Interface labels switch language.',saved:'Progress saved',loaded:'Progress loaded',cheatContacts:'My emergency contacts',cheatHint:'Make it yours: edit any name or number, add or delete rows. Everything saves automatically on this device and prints on your cheat sheet.',addContact:'+ Add contact',myNotes:'My notes',notesPh:'Allergies, medication, door codes for babysitters, your address for emergency calls…',rules:'The 10 golden rules',keyNums:'Key measurements at a glance',delRow:'Remove',notCovered:'Topic not covered in this module? Check the cheat sheet, ask your health professional, or request it via your SafeLife store page - new checks arrive in free updates.',printNote:'All checks are automatically expanded to full detail when printing - no need to open them first.',mn1:'Newborn',mn2:'Infant',mn3:'Toddler',mn4:'Preschooler',mn5:'School-Age',mn6:'Teenager',mn7:'Young Adult',mn8:'Adult',mn9:'Middle-Aged Adult',mn10:'Active Seniors',mn11:'Advanced Age',mn12:'90+ and Longevity',
+en:{name:'English',manual:'Manual',cheat:'Cheat Sheet',printPdf:'Print / PDF',save:'Save',load:'Load',theme:'Theme',checksDone:'checks done',heroTitle:'Toddler Safety - 1 to 3 Years',heroSub:'84 evidence-based safety checks across 6 zones · Toddlers are curious and quick - a few calm changes keep them safe to explore',bz1:'Sleep & Bedroom',bz2:'Mealtime',bz3:'Water & Bathroom',bz4:'Feelings & Safeguarding',bz5:'Garden & Outdoors',bz6:'Car & Road',overallProgress:'Overall Progress',ofWord:'of',z1:'Bedroom & Sleep',z2:'Kitchen & Mealtime',z3:'Bathroom & Water',z4:'Emotional & Safeguarding',z5:'Outdoor & Community',z6:'Car, Travel & Road',zd1:'14 checks: cot-to-bed transition, stair gates, window restrictors, blind cords, button batteries and furniture tip-over.',zd2:'14 checks: choking foods, hot-drink scalds, highchairs, allergies, dishwasher dangers and toddler nutrition.',zd3:'14 checks: bath drowning risk, scalds, toilet locks, medicines, toothbrushing and slip hazards.',zd4:'14 checks: PANTS body safety, tantrums, positive discipline, screen time, language red flags and safeguarding.',zd5:'14 checks: driveways, ponds, paddling pools, toxic plants, playgrounds, dog bites and road awareness.',zd6:'14 checks: UN R129 from 15 months, rear-facing, harness fit, hot cars, road crossing and travel.',critical:'Critical',high:'High',medium:'Medium',low:'Low',legendCritical:'Critical = immediate action',legendHigh:'High = urgent attention',noResults:'No checks match your search. Try different keywords.',searchPh:'Search checks… e.g. stair gate, grapes, blind cord, car seat, pond…',who:'Who',what:'What',where:'Where',why:'Why',how:'How',standards:'Standards & Measurements',example:'Real-World Example',quickTip:'Quick Win',markAll:'Mark All Complete',unmarkAll:'Unmark All',expandAll:'Expand All',collapseAll:'Collapse All',celebrate:'All 84 checks complete - your home is SafeLife certified! Print your checklist as a keepsake.',collTitle:'The SafeLife Collection',collSub:'One safety system for every stage of life. Every module below is a complete, standalone 84-check system - available separately.',owned:'✓ Current Module',addon:'Available Separately',disclaimer:'This checklist is educational and does not replace professional medical advice. Always consult your doctor or health professional.',manualTitle:'User Manual',cheatTitle:'Emergency Cheat Sheet',printTitle:'Print or Save as PDF',printHint:'Choose what to print. To save as a PDF instead of printing on paper, choose "Save as PDF" as the printer in the print dialog.',printZone:'Current zone only',printCheat2:'Cheat sheet',printAll:'Full checklist (all 84)',printCheat:'🖨️ Print cheat sheet',langNote:'Safety check content is written in English (verified international guidance). Interface labels switch language.',saved:'Progress saved',loaded:'Progress loaded',cheatContacts:'My emergency contacts',cheatHint:'Make it yours: edit any name or number, add or delete rows. Everything saves automatically on this device and prints on your cheat sheet.',addContact:'+ Add contact',myNotes:'My notes',notesPh:'Allergies, medication, door codes for babysitters, your address for emergency calls…',rules:'The 10 golden rules',keyNums:'Key measurements at a glance',delRow:'Remove',notCovered:'Topic not covered in this module? Check the cheat sheet, ask your health professional, or request it via your SafeLife store page - new checks arrive in free updates.',printNote:'All checks are automatically expanded to full detail when printing - no need to open them first.',mn1:'Newborn',mn2:'Infant',mn3:'Toddler',mn4:'Preschooler',mn5:'School-Age',mn6:'Teenager',mn7:'Young Adult',mn8:'Adult',mn9:'Middle-Aged Adult',mn10:'Active Seniors',mn11:'Advanced Age',mn12:'90+ and Longevity',
 manualBody:'<h4>🚀 Getting started</h4><p>84 checks in 6 zones. Tap any check to see Who / What / Where / Why / How, exact measurements and standards, a real-world example and a quick-win tip.</p><h4>✅ Progress</h4><p>Tick the box to complete a check - bars and counters update instantly. Each zone has Mark All / Unmark All and Expand / Collapse All buttons, and the floating ↑ ↓ arrows jump between checks.</p><h4>🔍 Search &amp; filters</h4><p>The search box filters all 84 checks live across every zone. Tap a risk pill (Critical / High / Medium / Low) to filter by risk level; tap again to clear.</p><h4>🎨 Personalise</h4><p>Pick a colour theme and light or dark mode - remembered on this device. Make the cheat sheet yours: add your own emergency numbers and notes.</p><h4>💾 Save &amp; 🖨️ Print</h4><p>Progress saves automatically on this device as you go. To move your progress to another device or keep a backup, tap 💾 Save - this downloads a small file. On the new device (or after clearing your browser), open the same checklist, tap 📂 Load, and choose that file to restore your progress exactly where you left off. Keep the file somewhere safe, like your email or a notes app. Print the full checklist, one zone, or your personalised cheat sheet - all checks expand automatically when printing. Choose "Save as PDF" in the print dialog to create a PDF.</p>'}
 };
 
@@ -544,10 +572,10 @@ const ZONES = [
         tip:'Stand in each room and ask: "Can my toddler get their chest above the sill using anything in this room?" If yes, move the furniture today and fit a restrictor this week.' },
 
       { id:'t05', num:'T05', risk:'critical', title:'Blind Cord Strangulation (BS EN 13120)',
-        who:'All parents - this hazard kills quickly and silently',
+        who:'All parents - this hazard is quick and silent, so prevention matters most',
         what:'Looped blind cords, chains, or any cord within a toddler\'s reach - strangulation happens in under a minute',
         where:'Bedroom and every room with corded window coverings; cots and beds placed near windows',
-        why:'A toddler\'s head can slip into a cord loop but not out. Strangulation is silent, takes 15 seconds to unconsciousness, and has killed toddlers during naps in rooms parents believed were safe. BS EN 13120 requires new blinds to be cordless or have concealed/breakaway cords.',
+        why:'A toddler\'s head can slip into a cord loop but not out. Cord strangulation happens quickly and silently, often during naps, so every cord must be out of reach (BS EN 13120). BS EN 13120 requires new blinds to be cordless or have concealed/breakaway cords.',
         how:'Choose cordless blinds wherever possible. For existing blinds: fit breakaway connectors, cut looped cords, and anchor cords in tensioners or cleats at least 1.5m (5 ft) above the floor. Move cots, beds and climbable furniture away from all windows with cords.',
         measurement:'BS EN 13120 (internal blinds - child safety); cords cleated ≥1.5m (5 ft) high; breakaway connectors that release under a child\'s weight; no looped cord accessible below that height.',
         example:'A cot sits within reach of a looped blind chain. During a nap, a 16-month-old stands, reaches the loop, and slips. There is no sound.',
@@ -557,7 +585,7 @@ const ZONES = [
         who:'All parents - button batteries are in far more devices than you think',
         what:'Coin/button cells in night lights, remotes, key fobs, musical toys and cards - lethal if swallowed or lodged in the nose',
         where:'Bedroom devices, toy boxes, drawers, visitors\' bags',
-        why:'A lodged button battery creates a caustic reaction that burns through the oesophagus within 2 hours - even a "dead" battery. Injuries are frequently fatal or life-changing, and the swallowing event is often unwitnessed.',
+        why:'A lodged button battery creates a caustic reaction that burns through the oesophagus within 2 hours - even a "dead" battery. Injuries can be severe and life-changing, and the swallowing is often not seen.',
         how:'Audit every device in the child\'s environment. Choose toys with screwed battery compartments (required by toy safety standard EN 71 / IEC 62115). Tape shut or replace items with loose compartments. Store spare batteries locked. If ingestion is suspected: go to emergency care immediately - do not wait for symptoms, do not induce vomiting.',
         measurement:'Toy battery compartments must need a tool to open (EN 71 / IEC 62115); oesophageal burns begin within 2 hours; suspected ingestion = immediate emergency department, mention "button battery" on arrival.',
         example:'A greeting card that plays music is left on the floor after a birthday. A 2-year-old picks out the shiny coin cell and swallows it. She only becomes visibly unwell hours later.',
@@ -567,7 +595,7 @@ const ZONES = [
         who:'Families with bunk beds, or toddlers sharing a room with older siblings',
         what:'A toddler sleeping or playing on a top bunk, or climbing a sibling\'s bunk ladder',
         where:'Shared bedrooms with bunk beds',
-        why:'Bunk bed falls cause thousands of child injuries every year, and entrapment between guard rail and mattress has caused deaths. The safety standard BS EN 747-1 and manufacturer guidance worldwide agree: no child under 6 on a top bunk - awake or asleep.',
+        why:'Bunk bed falls are a common cause of child injury, and a gap between guard rail and mattress can trap a small child. The safety standard BS EN 747-1 and manufacturer guidance worldwide agree: no child under 6 on a top bunk - awake or asleep.',
         how:'Keep toddlers off top bunks entirely. Fit guard rails on all sides of the top bunk, use the correct mattress thickness (marked on the frame) so the rail stands at least 160mm (6.3 in) above the mattress, remove the ladder during the day if a toddler is in the room, and ban playing on bunks.',
         measurement:'BS EN 747-1 (bunk beds); minimum 6 years for top bunk; guard rail ≥160mm (6.3 in) above mattress top; maximum mattress height marked inside the frame.',
         example:'A 2-year-old follows his 7-year-old brother up the ladder during play. He falls backwards from the top rung onto the floor.',
@@ -577,7 +605,7 @@ const ZONES = [
         who:'All parents - tip-overs are a leading hidden killer of toddlers',
         what:'Unanchored chests of drawers, wardrobes, bookcases and TVs that topple when climbed',
         where:'Bedroom and every room; drawers are used as steps',
-        why:'A toddler pulling out drawers creates a staircase; the furniture\'s balance point shifts and it falls. A falling chest or TV delivers crushing head and chest injuries. Tip-overs kill young children worldwide every year - most incidents involve furniture parents "never thought could fall".',
+        why:'A toddler pulling out drawers creates a staircase; the furniture\'s balance point shifts and it falls. A falling chest or TV delivers crushing head and chest injuries. Furniture and TV tip-overs are a known cause of serious injury to young children (US CPSC) - and often involve furniture parents "never thought could fall".',
         how:'Anchor every freestanding unit taller than 60cm (24 in) to the wall with anti-tip straps or brackets (two per unit). Strap TVs to the wall or their stand. Fit drawer locks so drawers cannot form steps. Never leave remote controls or toys on top of furniture - they invite climbing.',
         measurement:'Anti-tip restraints on all units >60cm (24 in) tall; two fixings per unit into solid wall material; TV straps rated for the screen\'s weight; furniture stability standards (e.g. EN 14749).',
         example:'A toddler climbs open drawers to reach a toy on top of the chest. The unit tips in under a second - the weight of a fridge landing on a 12kg (26 lb) child.',
@@ -637,7 +665,7 @@ const ZONES = [
         who:'All parents - toddlers still mouth objects up to age 3',
         what:'Coins, marbles, sibling toys with small parts, hair clips and deflated balloons on floors - choking hazards during unsupervised bedroom time',
         where:'Toddler\'s bedroom floor, under furniture, shared sibling spaces',
-        why:'Anything that fits through a toilet-roll tube (about 32mm / 1.25 in) can block a toddler\'s airway. Deflated balloons are the most dangerous of all - they mold to the airway and are nearly impossible to expel. Older siblings\' toys are the classic source.',
+        why:'Anything that fits through a toilet-roll tube (about 32mm / 1.25 in) can block a toddler\'s airway. Deflated balloons are the most dangerous of all - they mould to the airway and are nearly impossible to expel. Older siblings\' toys are the classic source.',
         how:'Do a daily floor sweep of the toddler\'s room, checking under the bed and furniture. Use the toilet-roll-tube test for any small item. Store older siblings\' small-part toys (marked 3+) in lidded boxes on high shelves, and give siblings a "small toys stay at the table" rule. Never leave balloons - inflated or burst - in a toddler\'s space.',
         measurement:'Choke-test cylinder ≈ 32mm (1.25 in) diameter (small-parts test per EN 71); toys marked "not suitable under 3" kept inaccessible; balloons always supervised.',
         example:'A burst balloon from a party settles under the toddler\'s bed. Days later she finds it, chews it, and inhales the fragment.',
@@ -1028,7 +1056,7 @@ const ZONES = [
         example:'A father develops insomnia, irritability and dread during his daughter\'s tantrum year - and dismisses it as "just tiredness" until the family doctor asks directly.',
         tip:'Put a twice-yearly "state of the parents" chat in the calendar like a dental check. Ten honest minutes catches what a year of coping hides.' },
 
-      { id:'t52', num:'T52', risk:'medium', title:'Stranger Awareness - Empowering, Not Terrifying',
+      { id:'t52', num:'T52', risk:'medium', title:'Stranger Awareness - Empowering and Calm',
         who:'Parents of increasingly independent 2–3 year olds',
         what:'Either no safety messaging at all, or fear-based "stranger danger" that doesn\'t match how harm actually happens',
         where:'Parks, shops, gatherings - and conversations at home',
@@ -1137,7 +1165,7 @@ const ZONES = [
         who:'All families with gardens, balconies or hedgerow walks',
         what:'Foxglove, laburnum, yew, monkshood, oleander, castor bean, and every unidentified tempting berry',
         where:'Home garden, grandparents\' beds, parks and lanes',
-        why:'Toddlers eat what looks like food, and gardens are stocked with plants whose leaves, seeds and berries range from irritant to lethal. Most exposures are low-harm - but the deadly shortlist grows in ordinary gardens, and berry season is toddler season.',
+        why:'Toddlers eat what looks like food, and gardens are stocked with plants whose leaves, seeds and berries range from irritant to lethal. Most exposures are low-harm - but a short list of toxic plants grows in ordinary gardens, and berry season is toddler season.',
         how:'Walk your garden and identify everything (plant-ID apps make this an hour\'s job); remove or fence the dangerous shortlist while children are small. Teach the absolute rule: "We never eat anything from outside unless a grown-up gives it." If ingestion happens: remove residue from the mouth, keep a sample/photo of the plant, contact your poisons information centre - don\'t induce vomiting.',
         measurement:'Garden audit with plant ID; high-toxicity examples: laburnum, yew, foxglove, monkshood, oleander; ingestion → poisons centre with plant sample/photo.',
         example:'Bright laburnum pods look exactly like pea pods to a 2-year-old raised on garden peas. The resemblance is the whole hazard.',
@@ -1468,7 +1496,7 @@ function renderAll(){
     const bExpand = document.createElement('button'); bExpand.className='btn btn-outline'; bExpand.textContent=t('expandAll');
     const bCollapse = document.createElement('button'); bCollapse.className='btn btn-outline'; bCollapse.textContent=t('collapseAll');
     const bUnmark = document.createElement('button'); bUnmark.className='btn btn-outline'; bUnmark.textContent=t('unmarkAll');
-    const bMark = document.createElement('button'); bMark.className='btn btn-primary'; bMark.textContent=t('markAll');
+    const bMark = document.createElement('button'); bMark.className='btn btn-primary'; bMark.textContent=t('markAll');bMark.hidden=true;
     actions.append(bExpand,bCollapse,bUnmark,bMark);
     panel.appendChild(actions);
     const list = document.createElement('div');
@@ -2066,5 +2094,6 @@ window.TST_SAFE={id:'48dje8hd',accent:'#6E7F6A',backup:function(){document.getEl
 </script>
 <!-- ===== end Data Safety Notice ===== -->
 
+<script>/* Snag Tag 2026-12-16: seller tools only with #seller in the link */try{if(location.hash==='#seller')document.body.classList.add('seller-on')}catch(e){}</script>
 </body>
 </html>
